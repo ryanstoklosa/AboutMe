@@ -1,0 +1,51 @@
+/* ===== Page Background ===== */
+
+body{
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+
+
+/* ===== Title Section ===== */
+
+.header{
+    text-align:center;
+    color:darkblue;
+}
+
+
+/* ===== Content Boxes ===== */
+
+.box1{
+    background-color:white;
+    padding:20px;
+    margin:20px;
+}
+
+.box2{
+    background-color:lightgray;
+    padding:20px;
+    margin:20px;
+}
+
+.box3{
+    background-color:white;
+    padding:20px;
+    margin:20px;
+}
+
+
+/* ===== Links ===== */
+
+a{
+    color:red;
+}
+
+
+/* ===== Paragraphs ===== */
+
+p{
+    font-family:Verdana;
+}
+
